@@ -947,3 +947,116 @@ footer {
         scroll-behavior: auto !important;
     }
 }
+/* ===== SKILLS TAGS ===== */
+.skill-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.skill-tags span {
+    padding: 11px 20px;
+    border: 1px solid #888;
+    background: linear-gradient(
+        135deg,
+        #333,
+        #111,
+        #555
+    );
+    color: #eee;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: .3s ease;
+}
+
+.skill-tags span:hover {
+    background: linear-gradient(
+        135deg,
+        #eee,
+        #999,
+        #fff
+    );
+    color: #111;
+    border-color: #fff;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 18px #aaa5;
+}
+/* ===== INTERACTIVE SKILL TAGS ===== */
+
+.skill-tags {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 40px;
+}
+
+.skill-tag {
+    position: relative;
+    min-height: 115px;
+    padding: 22px 18px;
+    background: linear-gradient(145deg, #292929, #090909, #444);
+    border: 1px solid #777;
+    color: #eee;
+    cursor: pointer;
+    transition: all .35s ease;
+    overflow: hidden;
+}
+
+.skill-tag span {
+    display: block;
+    color: #aaa;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.skill-tag strong {
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.skill-tag p {
+    display: none;
+    margin-top: 15px;
+    color: #222;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.skill-tag:hover {
+    background: linear-gradient(135deg, #eee, #999, #fff);
+    color: #111;
+    border-color: #fff;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px #aaa5;
+}
+
+.skill-tag:hover span {
+    color: #444;
+}
+
+/* 點擊後展開 */
+.skill-tag.active {
+    background: linear-gradient(135deg, #eee, #aaa, #fff);
+    color: #111;
+    border-color: #fff;
+    box-shadow: 0 8px 25px #aaa5;
+}
+
+.skill-tag.active span {
+    color: #444;
+}
+
+.skill-tag.active p {
+    display: block;
+}
+
+/* 手機版 */
+@media (max-width: 600px) {
+    .skill-tags {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
