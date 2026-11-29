@@ -23,27 +23,3 @@ sections.forEach((section) => {
     section.classList.add("reveal");
     observer.observe(section);
 });
-
-// ===== SKILL TAG CLICK INTERACTION =====
-
-document.addEventListener("DOMContentLoaded", function () {
-
-    const skillTags = document.querySelectorAll(".skill-tag");
-
-    skillTags.forEach(function (tag) {
-
-        tag.addEventListener("click", function () {
-
-            skillTags.forEach(function (item) {
-                item.classList.remove("active");
-            });
-
-            if (!tag.classList.contains("active")) {
-                tag.classList.add("active");
-            }
-
-        });
-
-    });
-
-});
