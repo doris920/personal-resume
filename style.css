@@ -1023,3 +1023,54 @@ footer {
         gap: 12px;
     }
 }
+/* ===== INSTAGRAM LINK ===== */
+
+.about-details a {
+    color: #d8d8df;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.about-details a:hover {
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255,255,255,.8);
+}
+
+.about-details a[href*="instagram"] {
+    letter-spacing: 1px;
+    border-bottom: 1px solid #777;
+    padding-bottom: 3px;
+}
+
+.about-details a[href*="instagram"]:hover {
+    border-color: #fff;
+    text-shadow: 0 0 12px #fff;
+}
+.instagram-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #777;
+    color: #fff;
+    position: relative;
+    z-index: 5;
+}
+
+.instagram-box span {
+    color: #888;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.instagram-box a {
+    color: #eee;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.instagram-box a:hover {
+    color: #fff;
+    text-shadow: 0 0 12px #fff;
+}
