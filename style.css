@@ -513,22 +513,40 @@ section {
     border: 1px solid #444;
 }
 
+/* ===== CHROME SILVER SKILL BAR ===== */
+
 .skill-progress {
+    position: relative;
     width: var(--progress);
     height: 100%;
+
     background: linear-gradient(
-        90deg,
-        #555,
-        #ddd,
-        #fff,
-        #888
+        180deg,
+        #ffffff 0%,
+        #bfc3c8 20%,
+        #f8f8f8 38%,
+        #858b92 55%,
+        #e8e8e8 75%,
+        #ffffff 100%
     );
-    box-shadow: 0 0 15px rgba(255,255,255,.3);
+
+    border-right: 1px solid #fff;
+
+    box-shadow:
+        0 0 8px rgba(255,255,255,.35),
+        0 0 18px rgba(190,195,205,.2),
+        inset 0 1px 3px rgba(255,255,255,.8);
+
     animation: skill-enter 1.5s ease both;
 }
 
 @keyframes skill-enter {
-    from { width: 0; }
+    from {
+        width: 0;
+    }
+    to {
+        width: var(--progress);
+    }
 }
 
 .skill-footer {
